@@ -1,0 +1,36 @@
+title: Elora Bonus
+originalAuthor: ColossusSteppes
+description: Don't worry about it.
+game: kh1
+dependencies: 
+assets:
+- name: remastered\tz00_02.img\-11f500.dds
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: remastered\tz00_02.img\-11f500.dds
+- name: remastered\tz02.ard\-2c240.dds
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: remastered\tz02.ard\-2c240.dds
+- name: remastered\tz02.ard\-2e980.dds
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: remastered\tz02.ard\-2e980.dds
+- name: remastered\tz13.ard\-2c240.dds
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: remastered\tz13.ard\-2c240.dds
+- name: remastered\tz13.ard\-2e980.dds
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: remastered\tz13.ard\-2e980.dds
